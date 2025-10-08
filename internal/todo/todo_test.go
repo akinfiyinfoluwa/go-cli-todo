@@ -3,10 +3,10 @@ package todo
 import "testing"
 
 func TextNewItem (t *testing.T) {
-	item := NewItem("Learn Go")
+	item := NewItem("Do Go")
 
-	if item.Text != "Learn Go" {
-		t.Errorf("Expected text to 'Learn Go' and got %s", item.Text)
+	if item.Text != "Do Go" {
+		t.Errorf("Expected text to 'DO Go' and got %s", item.Text)
 	}
 
 	if item.Done {
